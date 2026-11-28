@@ -97,51 +97,14 @@
      HERO SECTION
      ============================================================ -->
   <section id="hero" aria-label="ICCB 2027 Conference Hero">
-    <!-- Background -->
     <canvas id="hero-canvas" aria-hidden="true"></canvas>
-    <div class="hero-bg-overlay" aria-hidden="true"></div>
-
     <!-- Hero Content -->
     <div class="hero-content">
       <!-- ========================================================
          ICCB27 LOGO
          ======================================================== -->
       <div class="hero-logo">
-        <img src="assets/iccb27-logo.webp" alt="ICCB 2027 - International Conference on Cancer Biology"
-          id="hero-logo-img" onerror="
-          this.style.display='none';
-          document.getElementById('hero-logo-svg').style.display='block';
-        " />
-
-        <!-- SVG fallback -->
-        <svg id="hero-logo-svg" style="display: none" viewBox="0 0 480 140" xmlns="http://www.w3.org/2000/svg"
-          aria-hidden="true">
-          <defs>
-            <linearGradient id="logo-red" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#992221" />
-              <stop offset="100%" stop-color="#5C0F1D" />
-            </linearGradient>
-
-            <linearGradient id="logo-blue" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#0E2361" />
-              <stop offset="100%" stop-color="#27539C" />
-            </linearGradient>
-          </defs>
-
-          <text x="0" y="120" font-family="Space Grotesk, sans-serif" font-weight="900" font-size="130"
-            fill="url(#logo-red)">
-            iCCB
-          </text>
-
-          <text x="290" y="120" font-family="Space Grotesk, sans-serif" font-weight="900" font-size="130"
-            fill="url(#logo-blue)">
-            27
-          </text>
-
-          <circle cx="15" cy="18" r="14" fill="#27539C" opacity="0.9" />
-
-          <circle cx="15" cy="18" r="7" fill="#D6B24C" opacity="0.8" />
-        </svg>
+        <img src="assets/iccb27.png" alt="ICCB 2027 - International Conference on Cancer Biology" id="hero-logo-img" />
       </div>
 
       <!-- ========================================================
