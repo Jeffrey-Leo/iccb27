@@ -427,7 +427,8 @@ button {
 #hero {
   position: relative;
   min-height: 100vh;
-  height: 100vh;
+  min-height: 100svh;
+  height: auto;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -579,19 +580,19 @@ button {
   align-items: center;
   justify-content: flex-start;
 
-  width: min(100%, 560px);
+  width: min(100%, 500px);
   min-width: 0;
-  min-height: 72px;
+  min-height: 64px;
 
   margin-top: 16px;
   margin-bottom: 0;
 
-  padding: 8px 14px;
+  padding: 6px 12px;
 
   gap: 0;
 
   border: 1px solid transparent;
-  border-radius: 38px;
+  border-radius: 32px;
 
   background:
     linear-gradient(105deg, #FFFFFF 0%, #FBF8FF 56%, #F4F7FF 100%) padding-box,
@@ -616,9 +617,9 @@ button {
 
   flex: 1 1 0;
   min-width: 0;
-  gap: 13px;
+  gap: 11px;
 
-  padding: 0 13px;
+  padding: 0 10px;
 
   background: transparent;
   border: none;
@@ -632,8 +633,8 @@ button {
    ============================================================ */
 
 #hero .hero-meta-item .icon {
-  width: 46px;
-  height: 46px;
+  width: 40px;
+  height: 40px;
 
   flex-shrink: 0;
 
@@ -663,8 +664,8 @@ button {
 
 #hero .hero-meta-item .icon svg {
   display: block;
-  width: 21px;
-  height: 21px;
+  width: 18px;
+  height: 18px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -687,7 +688,7 @@ button {
 
 #hero .hero-meta-item .text strong {
   color: #3D0C70;
-  font-size: 1.18rem;
+  font-size: 1.05rem;
   font-weight: 700;
 }
 
@@ -695,7 +696,7 @@ button {
 #hero .hero-meta-item .text small {
   color: #4F3580;
   font-family: var(--font-body);
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 400;
 }
 
@@ -716,7 +717,7 @@ button {
   top: 50%;
 
   width: 1px;
-  height: 48px;
+  height: 42px;
 
   transform: translateY(-50%);
 
@@ -729,7 +730,7 @@ button {
 
 #hero .hero-meta-item:last-child {
   flex: 0.96 1 0;
-  padding-left: 22px;
+  padding-left: 18px;
 }
 
 /* ============================================================
@@ -800,7 +801,7 @@ button {
 #hero .hero-scroll-hint {
   position: absolute;
 
-  bottom: 24px;
+  bottom: 32px;
   left: 50%;
 
   z-index: 15;
@@ -867,13 +868,13 @@ button {
   }
 
   #hero .hero-meta {
-    width: min(100%, 560px);
+    width: min(100%, 500px);
     min-width: 0;
   }
 
   #hero .hero-countdown {
     margin-top: 16px;
-    padding: clamp(10px, 1vw, 16px);
+    padding: clamp(8px, 0.8vw, 12px);
   }
 }
 
@@ -906,13 +907,13 @@ button {
   }
 
   #hero .hero-meta {
-    width: min(100%, 560px);
+    width: min(100%, 500px);
     min-width: 0;
   }
 
   #hero .hero-meta-item {
-    padding-right: 15px;
-    padding-left: 15px;
+    padding-right: 10px;
+    padding-left: 10px;
   }
 }
 
@@ -951,7 +952,7 @@ button {
   }
 
   #hero .hero-meta {
-    width: min(100%, 560px);
+    width: min(100%, 500px);
     min-width: 0;
     flex-wrap: nowrap;
   }
@@ -971,12 +972,12 @@ button {
   align-items: center;
   justify-content: center;
   gap: 0;
-  width: min(100%, 490px);
-  height: 80px;
+  width: min(100%, 440px);
+  height: 72px;
   margin: 20px auto 0;
-  padding: 8px 10px;
+  padding: 7px 8px;
   border: 1px solid transparent;
-  border-radius: 26px;
+  border-radius: 24px;
   background:
     linear-gradient(180deg, #FFFFFF 0%, #F7F2FF 100%) padding-box,
     linear-gradient(100deg, #7652FF 0%, #8A62F7 55%, #5B91FF 100%) border-box;
@@ -999,16 +1000,16 @@ button {
 
 #hero .countdown-item span {
   font-family: var(--font-numbers);
-  font-size: 1.5rem;
+  font-size: 1.35rem;
   font-weight: 700;
   line-height: 1;
   color: #4A0D76;
 }
 
 #hero .countdown-item small {
-  margin-top: 4px;
+  margin-top: 3px;
   font-family: var(--font-numbers);
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.01em;
@@ -1018,7 +1019,7 @@ button {
 #hero .countdown-separator {
   flex: 0 0 1px;
   align-self: center;
-  height: 40px;
+  height: 36px;
   margin: 0 2px;
   background: #6850B3;
   font-size: 0;
@@ -3525,6 +3526,40 @@ button {
   }
 }
 
+@media (min-width: 701px) and (max-height: 760px) {
+  #hero {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  #hero .hero-content {
+    padding-top: max(86px, 10vh);
+    padding-bottom: 0;
+  }
+
+  #hero .hero-scroll-hint {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    margin: 20px auto 24px;
+    transform: none;
+    animation:
+      fadeInUp 1s ease both,
+      heroScrollBounceFlow 2s 1.5s ease-in-out infinite;
+  }
+}
+
+@keyframes heroScrollBounceFlow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -3701,7 +3736,7 @@ button {
   }
 
   #hero .hero-countdown {
-    padding: clamp(10px, 1vw, 14px);
+    padding: clamp(8px, 0.8vw, 11px);
   }
 
   #speakers,
@@ -4191,23 +4226,23 @@ button {
   }
 
   #hero .hero-meta {
-    width: min(100%, 440px);
+    width: min(100%, 400px);
     min-width: 0;
     margin-top: 16px;
-    padding: 10px 16px;
+    padding: 8px 12px;
     flex-direction: column;
-    border-radius: 26px;
+    border-radius: 24px;
   }
 
   #hero .hero-meta-item {
     width: 100%;
     flex: none;
-    padding: 8px 6px;
+    padding: 6px 4px;
     justify-content: flex-start;
   }
 
   #hero .hero-meta-item+.hero-meta-item::before {
-    left: 56px;
+    left: 52px;
     right: 6px;
     top: 0;
     width: auto;
@@ -4225,41 +4260,41 @@ button {
   }
 
   #hero .hero-meta-item .icon {
-    width: 42px;
-    height: 42px;
+    width: 38px;
+    height: 38px;
   }
 
   #hero .hero-meta-item .text span,
   #hero .hero-meta-item .text small {
     color: #4F3580;
-    font-size: 0.88rem;
+    font-size: 0.8rem;
   }
 
   #hero .hero-meta-item .text small {
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     color: #4F3580;
   }
 
   #hero .hero-meta-item:last-child {
-    padding-left: 6px;
+    padding-left: 4px;
   }
 
   #hero .hero-countdown {
-    width: min(100%, 490px);
-    height: 72px;
-    padding: 7px 5px;
+    width: min(100%, 440px);
+    height: 64px;
+    padding: 6px 4px;
   }
 
   #hero .countdown-item span {
-    font-size: clamp(1.25rem, 6vw, 1.65rem);
+    font-size: clamp(1.1rem, 5vw, 1.45rem);
   }
 
   #hero .countdown-item small {
-    font-size: clamp(0.58rem, 2.7vw, 0.75rem);
+    font-size: clamp(0.52rem, 2.4vw, 0.68rem);
   }
 
   #hero .countdown-separator {
-    height: 36px;
+    height: 32px;
     margin-right: 2px;
     margin-left: 2px;
   }
@@ -4615,7 +4650,7 @@ button {
 
   #hero .hero-meta {
     margin-top: 18px;
-    padding: 10px 16px;
+    padding: 8px 12px;
   }
 
   .speakers-grid,
