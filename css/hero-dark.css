@@ -1,0 +1,77 @@
+#hero.hero-theme-dark {
+  --hero-background-color: #05051A;
+  --hero-title-color: #F8F7FC;
+  --hero-title-accent: #D62A90;
+  --hero-subtitle-color: #D9D4E8;
+  --hero-meta-background: linear-gradient(105deg, rgba(11, 9, 38, 0.9) 0%, rgba(38, 3, 107, 0.74) 100%);
+  --hero-meta-border: linear-gradient(100deg, #D62A90 0%, #634EF2 55%, #0A1FD4 100%);
+  --hero-meta-shadow: 0 8px 24px rgba(0, 0, 0, 0.38), 0 0 18px rgba(99, 78, 242, 0.15);
+  --hero-meta-text: #F8F7FC;
+  --hero-meta-strong: #FFFFFF;
+  --hero-meta-secondary: #D9D4E8;
+  --hero-meta-divider: rgba(217, 212, 232, 0.42);
+  --hero-icon-background: linear-gradient(135deg, #D62A90 0%, #6338D9 100%);
+  --hero-icon-inner: #26036B;
+  --hero-primary-background: linear-gradient(135deg, #3B0577 0%, #6338D9 55%, #0A1FD4 100%);
+  --hero-primary-shadow: 0 6px 22px rgba(10, 31, 212, 0.38);
+  --hero-primary-hover-shadow: 0 10px 28px rgba(99, 78, 242, 0.48);
+  --hero-template-background: linear-gradient(180deg, rgba(11, 9, 38, 0.82) 0%, rgba(11, 9, 38, 0.82) 100%);
+  --hero-template-hover-background: linear-gradient(135deg, rgba(99, 56, 217, 0.2) 0%, rgba(10, 31, 212, 0.22) 100%);
+  --hero-template-border: linear-gradient(135deg, #D62A90 0%, #6338D9 55%, #0A1FD4 100%);
+  --hero-template-color: #F8F7FC;
+  --hero-template-icon: #D9D4E8;
+  --hero-template-shadow: 0 5px 18px rgba(0, 0, 0, 0.32);
+  --hero-template-hover-shadow: 0 8px 22px rgba(99, 78, 242, 0.28);
+  --hero-poster-background: rgba(11, 9, 38, 0.78);
+  --hero-poster-border: rgba(99, 78, 242, 0.42);
+  --hero-poster-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  --hero-poster-text: #D9D4E8;
+  --hero-poster-icon: #A99AFF;
+  --hero-poster-highlight: #F05AAF;
+  --hero-countdown-background: linear-gradient(180deg, rgba(11, 9, 38, 0.92) 0%, rgba(5, 5, 26, 0.86) 100%);
+  --hero-countdown-border: linear-gradient(100deg, #6338D9 0%, #634EF2 55%, #0A1FD4 100%);
+  --hero-countdown-shadow: 0 6px 18px rgba(0, 0, 0, 0.34), 0 0 20px rgba(99, 78, 242, 0.16);
+  --hero-countdown-number: #F8F7FC;
+  --hero-countdown-label: #D9D4E8;
+  --hero-countdown-separator: rgba(153, 135, 246, 0.75);
+  --hero-scroll-text: #D9D4E8;
+  --hero-scroll-arrow: rgba(169, 154, 255, 0.84);
+  --hero-focus-color: #D62A90;
+  --hero-logo-shadow: 0 6px 18px rgba(99, 78, 242, 0.32);
+  background-color: var(--hero-background-color);
+}
+
+#hero.hero-theme-dark #hero-canvas {
+  background-image: url("../assets/hero_bg1.webp");
+}
+
+#hero.hero-theme-dark .hero-logo {
+  padding: 6px 14px;
+  background: #FFFFFF;
+  border: 1px solid rgba(182, 84, 230, 0.35);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(5, 5, 26, 0.14);
+}
+
+#hero.hero-theme-dark .hero-actions .btn-primary {
+  background: var(--hero-primary-background);
+  color: #FFFFFF;
+  box-shadow: var(--hero-primary-shadow);
+}
+
+#hero.hero-theme-dark .hero-actions .btn-primary:hover {
+  box-shadow: var(--hero-primary-hover-shadow);
+  transform: translateY(-2px);
+}
+
+#hero.hero-theme-dark .hero-actions .hero-abstract-btn {
+  background: var(--hero-template-background) padding-box, var(--hero-template-border) border-box;
+  color: var(--hero-template-color);
+  box-shadow: var(--hero-template-shadow);
+}
+
+#hero.hero-theme-dark .hero-actions .hero-abstract-btn:hover {
+  background: var(--hero-template-hover-background) padding-box, var(--hero-template-border) border-box;
+  box-shadow: var(--hero-template-hover-shadow);
+  transform: translateY(-2px);
+}

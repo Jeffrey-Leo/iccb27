@@ -1,0 +1,77 @@
+#hero.hero-theme-light {
+  --hero-background-color: #F8F7FC;
+  --hero-title-color: #26036B;
+  --hero-title-accent: #6338D9;
+  --hero-subtitle-color: #45416F;
+  --hero-meta-background: linear-gradient(105deg, #FFFFFF 0%, #FBF8FF 56%, #F4F7FF 100%);
+  --hero-meta-border: linear-gradient(100deg, #E63AE9 0%, #B24BFA 50%, #3988FF 100%);
+  --hero-meta-shadow: 0 7px 18px rgba(79, 45, 154, 0.16);
+  --hero-meta-text: #493078;
+  --hero-meta-strong: #3D0C70;
+  --hero-meta-secondary: #4F3580;
+  --hero-meta-divider: #59318E;
+  --hero-icon-background: linear-gradient(135deg, #E82BC9 0%, #CA00B7 100%);
+  --hero-icon-inner: #CA00B7;
+  --hero-primary-background: linear-gradient(135deg, #26036B 0%, #3B0577 35%, #6338D9 70%, #634EF2 100%);
+  --hero-primary-shadow: 0 6px 18px rgba(38, 3, 107, 0.24);
+  --hero-primary-hover-shadow: 0 10px 24px rgba(38, 3, 107, 0.34);
+  --hero-template-background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 100%);
+  --hero-template-hover-background: linear-gradient(135deg, #F8F7FC 0%, #EEE9FF 100%);
+  --hero-template-border: linear-gradient(135deg, #D62A90 0%, #26036B 24%, #6338D9 55%, #634EF2 78%, #0A1FD4 100%);
+  --hero-template-color: #26036B;
+  --hero-template-icon: #6338D9;
+  --hero-template-shadow: 0 5px 16px rgba(38, 3, 107, 0.12);
+  --hero-template-hover-shadow: 0 8px 20px rgba(38, 3, 107, 0.18);
+  --hero-poster-background: rgba(248, 247, 252, 0.94);
+  --hero-poster-border: rgba(99, 56, 217, 0.16);
+  --hero-poster-shadow: 0 4px 14px rgba(38, 3, 107, 0.1);
+  --hero-poster-text: #26036B;
+  --hero-poster-icon: #6338D9;
+  --hero-poster-highlight: #D62A90;
+  --hero-countdown-background: linear-gradient(180deg, #FFFFFF 0%, #F7F2FF 100%);
+  --hero-countdown-border: linear-gradient(100deg, #7652FF 0%, #8A62F7 55%, #5B91FF 100%);
+  --hero-countdown-shadow: 0 4px 10px rgba(82, 59, 173, 0.16);
+  --hero-countdown-number: #4A0D76;
+  --hero-countdown-label: #49317D;
+  --hero-countdown-separator: #6850B3;
+  --hero-scroll-text: #625B85;
+  --hero-scroll-arrow: rgba(99, 56, 217, 0.72);
+  --hero-focus-color: #6338D9;
+  --hero-logo-shadow: 0 6px 18px rgba(99, 56, 217, 0.16);
+  background-color: var(--hero-background-color);
+}
+
+#hero.hero-theme-light #hero-canvas {
+  background-image: url("../assets/hero_bg2.webp");
+}
+
+#hero.hero-theme-light .hero-logo {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#hero.hero-theme-light .hero-actions .btn-primary {
+  background: var(--hero-primary-background);
+  color: #FFFFFF;
+  box-shadow: var(--hero-primary-shadow);
+}
+
+#hero.hero-theme-light .hero-actions .btn-primary:hover {
+  box-shadow: var(--hero-primary-hover-shadow);
+  transform: translateY(-2px);
+}
+
+#hero.hero-theme-light .hero-actions .hero-abstract-btn {
+  background: var(--hero-template-background) padding-box, var(--hero-template-border) border-box;
+  color: var(--hero-template-color);
+  box-shadow: var(--hero-template-shadow);
+}
+
+#hero.hero-theme-light .hero-actions .hero-abstract-btn:hover {
+  background: var(--hero-template-hover-background) padding-box, var(--hero-template-border) border-box;
+  box-shadow: var(--hero-template-hover-shadow);
+  transform: translateY(-2px);
+}
