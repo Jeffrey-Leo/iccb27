@@ -2616,6 +2616,7 @@ button {
   font-weight: 800;
   letter-spacing: 0.12em;
   color: var(--dna-gold);
+  text-transform: uppercase;
 }
 
 
@@ -3550,6 +3551,7 @@ button {
 }
 
 @keyframes heroScrollBounceFlow {
+
   0%,
   100% {
     transform: translateY(0);
