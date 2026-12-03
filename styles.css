@@ -2778,12 +2778,19 @@ button {
 }
 
 .footer-brand .brand-logo {
+  width: fit-content;
+  max-width: 100%;
+  padding: 6px 8px;
+  background: #fff;
+  border-radius: 4px;
   margin-bottom: 20px;
 }
 
 .footer-brand .brand-logo img {
   height: 48px;
   width: auto;
+  max-width: 100%;
+  vertical-align: middle;
   /* filter: drop-shadow(0 2px 8px rgba(214, 178, 76, 0.3)); */
 }
 
